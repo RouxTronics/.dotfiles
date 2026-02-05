@@ -1,0 +1,43 @@
+# ─── System / Quick actions ─────────────────────────────────────
+alias 123='sudo shutdown now'
+alias 1234='sudo reboot'
+alias reload-zsh='source zshrc && exec zsh'
+alias zshrc='~/.zshrc'
+# ─── Editor ─────────────────────────────────────────────────────
+alias vim='nvim'
+alias vi='nvim'
+
+# ─── Dotfiles management ────────────────────────────────────────
+alias dotfiles='/usr/bin/git --git-dir=$HOME/.dotfiles --work-tree=$HOME'
+
+# ─── Directory shortcuts ────────────────────────────────────────
+alias website='cd ~/Labs/Obsidian/rouxtronics.github.io && bundle exec jekyll serve --livereload'
+
+# ─── Tools & pentest ────────────────────────────────────────────
+#alias tmux='tmux -f ~/.config/tmux/tmux.conf'
+
+# Google Drive mount (background)
+alias gdrive='rclone mount gdrive: /mnt/google-drive-mount --vfs-cache-mode full &'
+
+# Scanning / security tools
+alias fscan='~/Labs/Tools/fscan'
+alias exegol='sudo -E /home/rouxtronics/.local/bin/exegol'
+
+# ─── Optional: safer rm / cp / mv (uncomment if you want) ───────
+# alias rm='rm -i'
+# alias cp='cp -i'
+# alias mv='mv -i'
+
+# ─── Common shortcuts you might want to consider ────────────────
+# alias gs='git status'
+# alias gp='git push'
+# alias gl='git log --oneline --graph'
+# alias cat='bat'
+# alias ls='ls --color=auto --group-directories-first'
+# alias ll='ls -la --time-style=long-iso'
+
+#─── dotfiles aliases ───
+#alias dot='dotfiles'
+#alias ds='dotfiles status'
+#alias da='dotfiles add'
+#alias dc='dotfiles commit'
