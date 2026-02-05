@@ -1,0 +1,35 @@
+# Home clutter
+Downloads/
+Desktop/
+Documents/
+Music/
+Pictures/
+Videos/
+
+# Cache / state
+.cache/
+.local/share/
+.local/state/
+
+# SSH private material (never commit)
+.ssh/id_*
+.ssh/known_hosts
+
+# GPG
+.gnupg/
+
+# Language tooling
+.npm/
+.cargo/
+.rustup/
+.go/
+.gradle/
+.maven/
+
+# Neovim junk
+.config/nvim/.luarc.json
+.config/nvim/.cache/
+
+# OS / editor
+.DS_Store
+Thumbs.db
